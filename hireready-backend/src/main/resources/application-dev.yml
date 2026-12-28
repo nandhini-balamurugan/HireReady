@@ -1,0 +1,10 @@
+spring:
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: ${JPA_DDL_AUTO:validate}
+
+logging:
+  level:
+    com.hireready: DEBUG
+    org.springframework.security: INFO

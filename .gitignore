@@ -1,0 +1,22 @@
+# Java / Maven
+hireready-backend/target/
+hireready-backend/uploads/
+hireready-backend/data/
+*.class
+*.log
+
+# Node / Vite
+hireready-frontend/node_modules/
+hireready-frontend/dist/
+hireready-frontend/.env.local
+
+# Env & Secrets
+.env
+*.pem
+*.key
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.DS_Store
